@@ -6,13 +6,17 @@ C'est un jeu d'aventure ou tu joues un pentester qui teste le reseau d'une entre
 
 Lien du repo : https://github.com/theosugier/sugier-tp-web
 
-Installation et lancement
+## Installation et lancement
 
 Il n'y a rien a installer, c'est juste du HTML et du CSS. Il faut juste un navigateur (Chrome, Firefox, Edge...).
 
 1. Recuperer le projet :
-git clone https://github.com/theosugier/sugier-tp-web.git
-(ou telecharger le zip depuis GitHub avec le bouton Code puis Download ZIP)
+
+   ```
+   git clone https://github.com/theosugier/sugier-tp-web.git
+   ```
+
+   (ou telecharger le zip depuis GitHub avec le bouton Code puis Download ZIP)
 
 2. Ouvrir le dossier sugier-tp-web et double cliquer sur index.html
 
